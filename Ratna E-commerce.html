@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Toko Online Sederhana</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            background: #f5f6fa;
+        }
+
+        header {
+            background: linear-gradient(90deg, #4CAF50, #2ecc71);
+            color: white;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da') no-repeat center/cover;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        .hero button {
+            margin-top: 20px;
+            background: #ff9800;
+            border-radius: 20px;
+        }
+
+        .produk {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 15px;
+            width: 220px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        button {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 10px;
+        }
+
+        button:hover {
+            background: #2ecc71;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>🛍️ TokoKu</h2>
+    <nav>
+        <a href="#">Beranda</a>
+        <a href="#">Produk</a>
+        <a href="#">Kategori</a>
+        <a href="#">Keranjang</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Belanja Jadi Lebih Mudah</h1>
+    <p>Temukan produk favoritmu dengan harga terbaik</p>
+    <button>Belanja Sekarang</button>
+</section>
+
+<main>
+    <section class="produk">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff" alt="Sepatu">
+            <h3>Sepatu</h3>
+            <p>Rp 100.000</p>
+            <button>Tambah</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3" alt="Tas">
+            <h3>Tas</h3>
+            <p>Rp 150.000</p>
+            <button>Tambah</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518444028785-8f2c4d4e89b3" alt="Jam">
+            <h3>Jam Tangan</h3>
+            <p>Rp 200.000</p>
+            <button>Tambah</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b" alt="Kaos">
+            <h3>Kaos</h3>
+            <p>Rp 80.000</p>
+            <button>Tambah</button>
+        </div>
+
+    </section>
+</main>
+
+<footer>
+    <p>Kontak: 08123456789</p>
+    <p>&copy; 2026 TokoKu</p>
+</footer>
+
+</body>
+</html>
